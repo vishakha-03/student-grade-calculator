@@ -23,3 +23,5 @@ A simple command-line calculator built using Python.
 
 ## Author
 Vishakha
+# student-grade-calculator
+A beginner Python grade calculator
